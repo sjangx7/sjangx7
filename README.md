@@ -81,7 +81,8 @@ AI & Machine Learning
 Cloud Development
 Full-Stack Development
 Data & Automation
-📫 Connect With Me
+
+Connect With Me via:
 
 LinkedIn: [Add LinkedIn URL]
 
