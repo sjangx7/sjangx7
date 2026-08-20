@@ -1,101 +1,111 @@
-## Hi, my name is Sae Jang!
+# Hi, I'm Sae Jang 👋
 
-I am a First-Class BSc (Hons) Computing Graduate from Glasgow Caledonian Universirty with a strong passion for software enginerring, artificial intelligence, cloud development and full-stack application.
+I'm a **First-Class BSc (Hons) Computing graduate** from Glasgow Caledonian University with interests in **software engineering, full-stack development, cloud computing and artificial intelligence**.
 
-My interests are include, socialising with friends, gaming, sports and programming. I also have a strong interest in pursuing a career regarding my degree where i can work with a team to build a develop something unique. I am diligent and always eager to learn more. I enjoy building practical software that combines problem solving with clean development practices and modern technologies.
+I enjoy building practical software and exploring how different technologies can be combined to solve real-world problems. My projects span full-stack web development, machine learning, AWS serverless architecture, Android development and explainable decision-support systems.
 
-My featured projects include:
+I'm currently looking to begin my career in technology, where I can contribute to real projects, collaborate with experienced developers and continue developing my technical skills.
 
-AI-Assisted Medical Triage Chatbot
+---
 
-An explainable AI-assisted triage system designed to interpret reported symptoms and provide an appropriate urgency classification.
+## 🚀 Featured Projects
 
-Tech: Node.js · Express.js · JavaScript · Rule-Based AI · NLP-style Processing
+### 🩺 AI-Assisted Medical Triage Chatbot
 
-View Project →
+An explainable rule-based medical triage application that interprets reported symptoms, detects potential red flags and provides transparent urgency recommendations.
 
-AWS Image Analysis Pipeline
+**Tech:** Node.js · Express.js · JavaScript · Rule-Based AI · NLP-style Processing
 
-An event-driven cloud application that processes uploaded images using multiple AWS services and automatically stores results and sends notifications.
+[View Project →](https://github.com/sjangx7/ai-medical-triage-chatbot)
 
-Tech: Python · Boto3 · AWS S3 · SQS · Lambda · Rekognition · DynamoDB · SNS
+---
 
-View Project →
+### ☁️ AWS Image Analysis Pipeline
 
-Customer Churn Prediction
+A serverless, event-driven image analysis pipeline that processes uploaded images using AWS Rekognition, stores analysis results and automatically triggers notifications when defined conditions are detected.
 
-A machine learning project investigating different classification algorithms for predicting customer churn.
+**Tech:** Python · Boto3 · AWS S3 · SQS · Lambda · Rekognition · DynamoDB · SNS
 
-Tech: Python · Scikit-learn · Random Forest · Logistic Regression · SVM
+[View Project →](https://github.com/sjangx7/aws-image-analysis-pipeline)
 
-View Project →
+---
 
-Dance Class Booking System
+### 📊 Customer Churn Prediction
 
-A full-stack web application designed to manage dance classes, bookings and customer information.
+A leakage-aware machine learning project comparing classification algorithms for predicting customer churn, with preprocessing, model evaluation, ROC analysis and feature importance.
 
-Tech: Node.js · Express.js · JavaScript · Mustache · NeDB
+**Tech:** Python · Scikit-learn · Pandas · Random Forest · Logistic Regression · SVM
 
-View Project →
+[View Project →](https://github.com/sjangx7/customer-churn-prediction-ml)
 
-Timezone & Currency Converter
+---
 
-An Android application providing currency conversion and timezone information through API integration.
+### 💃 Dance Class Booking System
 
-Tech: Java · Android Studio · APIs · MVVM
+A full-stack booking platform for managing dance courses, classes and users, featuring authentication, booking management and role-based administrative functionality.
 
-View Project →
+**Tech:** Node.js · Express.js · JavaScript · Mustache · NeDB · bcrypt
 
-Technical Skills
-Languages
+[View Project →](https://github.com/sjangx7/dance-class-booking-system)
 
-JavaScript Python Java SQL HTML CSS
+---
 
-Software Development
+### 💱 Android Currency Converter
 
-Node.js Express.js REST APIs MySQL Git GitHub
+A native Android application featuring live GBP exchange rates, currency search, bidirectional conversion, background updates and responsive portrait and landscape layouts.
 
-Cloud & AWS
+**Tech:** Java · Android Studio · MVVM · LiveData · RecyclerView · WorkManager
 
-AWS Lambda Amazon S3 Amazon SQS Amazon SNS DynamoDB Amazon Rekognition Boto3
+[View Project →](https://github.com/sjangx7/android-currency-converter)
 
-AI & Machine Learning
+---
 
-Machine Learning Classification NLP Scikit-learn Random Forest Logistic Regression SVM
+## 🛠️ Technical Skills
 
-Mobile Development
+**Languages**  
+JavaScript · Python · Java · SQL · HTML · CSS
 
-Java Android Studio MVVM
+**Web & Software Development**  
+Node.js · Express.js · REST APIs · Git · GitHub · MySQL
 
-Education
+**Cloud & AWS**  
+AWS Lambda · S3 · SQS · SNS · DynamoDB · Rekognition · Boto3
 
-BSc (Hons) Computing — First Class Honours
+**AI & Machine Learning**  
+Scikit-learn · Classification · Random Forest · Logistic Regression · SVM · NLP-style Processing
+
+**Mobile Development**  
+Android Studio · Java · MVVM · LiveData · RecyclerView · WorkManager
+
+---
+
+## 🎓 Education
+
+**BSc (Hons) Computing — First Class Honours**  
 Glasgow Caledonian University
 
-HND Software Development — Grade A
+**HND Software Development — Grade A**  
 North East Scotland College
 
-Currently Interested In
-Software Engineering
-AI & Machine Learning
-Cloud Development
-Full-Stack Development
-Data & Automation
+---
 
-Connect With Me via:
+## 🎯 Areas of Interest
 
-LinkedIn: [Add LinkedIn URL]
+- Software Engineering
+- Full-Stack Development
+- Cloud Computing
+- Artificial Intelligence & Machine Learning
+- Data & Automation
 
-Portfolio: [Coming Soon]
+---
 
-CV: [Add CV link when available]
+## 📫 Connect With Me
 
-Always learning. Always building.
+**LinkedIn:** www.linkedin.com/in/
+sae-jang-4a7483418
+  
+**Portfolio:** Coming Soon
 
+---
 
-
-
-
-
-
-
+*Always learning. Always building.*
